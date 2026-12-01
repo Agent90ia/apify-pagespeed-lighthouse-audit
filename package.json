@@ -1,0 +1,10 @@
+{
+  "name": "pagespeed-lighthouse-audit",
+  "version": "0.1.0",
+  "description": "Bulk PageSpeed / Lighthouse audit (Core Web Vitals, scores) for a list of URLs, no API key",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": { "start": "node src/main.js", "test": "node test/run-tests.js" },
+  "license": "Apache-2.0",
+  "dependencies": { "apify": "^3.8.0", "lighthouse": "^12.8.0", "chrome-launcher": "^1.2.0" }
+}

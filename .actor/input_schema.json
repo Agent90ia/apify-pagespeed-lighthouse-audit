@@ -1,0 +1,63 @@
+{
+  "title": "PageSpeed & Lighthouse Audit",
+  "type": "object",
+  "schemaVersion": 1,
+  "description": "List the page URLs you want to audit. Each URL is loaded in a real Chrome and measured with Lighthouse (the engine behind PageSpeed Insights). No Google API key needed.",
+  "properties": {
+    "urls": {
+      "title": "Page URLs",
+      "type": "array",
+      "description": "Public pages to audit (http or https). One audit is charged per URL and device.",
+      "editor": "stringList",
+      "prefill": ["https://example.com"]
+    },
+    "strategy": {
+      "title": "Device",
+      "type": "string",
+      "description": "Mobile (Lighthouse default: slow 4G, emulated phone) or desktop. 'Both' runs two audits per URL.",
+      "enum": ["mobile", "desktop", "both"],
+      "enumTitles": ["Mobile", "Desktop", "Both (2 audits per URL)"],
+      "default": "mobile",
+      "editor": "select"
+    },
+    "categories": {
+      "title": "Categories",
+      "type": "array",
+      "description": "Lighthouse categories to score. Performance gives the Core Web Vitals metrics.",
+      "editor": "select",
+      "items": { "type": "string", "enum": ["performance", "accessibility", "best-practices", "seo"] },
+      "default": ["performance"]
+    },
+    "topOpportunities": {
+      "title": "Top fixes per page",
+      "type": "integer",
+      "description": "How many of the biggest time-saving suggestions to return per page.",
+      "default": 5,
+      "minimum": 0,
+      "maximum": 20
+    },
+    "maxUrls": {
+      "title": "Maximum URLs",
+      "type": "integer",
+      "description": "Safety limit on the number of URLs processed in one run.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "timeoutSeconds": {
+      "title": "Page timeout (seconds)",
+      "type": "integer",
+      "description": "Maximum time to wait for a page to load.",
+      "default": 60,
+      "minimum": 15,
+      "maximum": 180
+    },
+    "includeFullReport": {
+      "title": "Save full Lighthouse JSON reports",
+      "type": "boolean",
+      "description": "Store the complete Lighthouse report of every audit in the key-value store (large files).",
+      "default": false
+    }
+  },
+  "required": ["urls"]
+}

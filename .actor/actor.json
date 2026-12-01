@@ -1,0 +1,29 @@
+{
+  "actorSpecification": 1,
+  "name": "pagespeed-lighthouse-audit",
+  "title": "PageSpeed & Lighthouse Audit - Core Web Vitals, No API Key",
+  "description": "Bulk PageSpeed Insights alternative: Lighthouse performance score, Core Web Vitals (LCP, CLS, TBT) and top fixes for many URLs. No Google API key.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "results": {
+          "title": "Page speed results",
+          "transformation": {},
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  },
+  "categories": [
+    "DEVELOPER_TOOLS",
+    "AUTOMATION"
+  ],
+  "output": "./output_schema.json"
+}

@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of PageSpeed & Lighthouse Audit",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit results",
+      "description": "One row per URL and device: Lighthouse category scores, Core Web Vitals (LCP, CLS, TBT), top fixes, status and errors.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=results"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Totals: audits completed and failed.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "body": "{\n  \"urls\": [\"https://example.com\"],\n  \"strategy\": \"mobile\",\n  \"categories\": [\"performance\"]\n}",
+  "contentType": "application/json"
+}
