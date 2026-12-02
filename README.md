@@ -80,5 +80,5 @@ Pay per event: **$0.005 per successful audit** (one URL on one device), no subsc
 
 This Actor returns raw audit data for developers. If you would rather get a finished deliverable, the author also runs two small done-for-you services (paid, with a free preview first):
 
-- [Website technical audit as a PDF](https://rinveta.com/audit-website-pdf/?c=gh-exp-audit): basic technical and SEO checks and the fixes to make, in priority order. €29 per site, €99 for five.
+- [Website technical audit as a PDF](https://rinveta.com/audit-website-pdf/?c=gh-exp-audit): basic technical and SEO checks and the fixes to make, in priority order. €29 per site, €99 for five. [See a sample report (PDF, a real audit of rinveta.com; in Italian)](https://rinveta.com/media/esempi/rinveta-audit-esempio-it.pdf?c=gh-exp-audit-sample).
 - [Weekly competitor sitemap change report](https://rinveta.com/competitor-sitemap-monitor/?c=gh-exp-sitemap): the pages a competitor added, removed or updated, every Monday. From €19 per month per site.
